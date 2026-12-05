@@ -1,0 +1,9 @@
+{
+  "name": "govibe-vibe-tribe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GoVibe Vibe Tribe - 3D city with live MCP + REST room API",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
